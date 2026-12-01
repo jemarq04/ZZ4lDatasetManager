@@ -602,6 +602,20 @@
         },
         "Attributes": {
             "GetXaxis().SetTitle": "#Delta #phi_{Z1,Z2}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+   "dRZ1Z2": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 6,
+            "xmin": 0,
+            "xmax": 6
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "#Delta R_{Z1,Z2}",
+            "GetYaxis().SetTitle": "Events",
             "GetYaxis().SetTitleOffset": 1.2
         }
     },
