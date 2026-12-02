@@ -1243,6 +1243,19 @@
             "GetYaxis().SetTitleOffset": 1.2
         }
     },
+   "GenZZPt": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 60,
+            "xmin": 0,
+            "xmax": 600
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen ZZ p_{T} [GeV]",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
 	"ZZEta": {
 		"Initialize": {
 			"type": "TH1D",
