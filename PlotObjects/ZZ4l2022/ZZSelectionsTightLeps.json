@@ -853,6 +853,32 @@
             "GetYaxis().SetTitleOffset": 1.2
         }
     },
+  "CosThetaLeading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "cos#theta_{Z1}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "CosThetaSubleading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "cos#theta_{Z2}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
   "CosThetaCombined": {
         "Initialize": {
             "type": "TH1D",
@@ -874,7 +900,20 @@
             "xmax": 1
         },
         "Attributes": {
-            "GetXaxis().SetTitle": "cos#theta^{*}",
+            "GetXaxis().SetTitle": "cos#theta*",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "CosThetaStarLeading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "cos#theta*",
             "GetYaxis().SetTitle": "Events",
             "GetYaxis().SetTitleOffset": 1.2
         }
@@ -901,6 +940,110 @@
         },
         "Attributes": {
             "GetXaxis().SetTitle": "#Delta#phi_{e^{+}#mu^{-}}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosTheta1": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen cos#theta_{Z1}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosTheta2": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen cos#theta_{Z2}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosThetaLeading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen cos#theta_{Z1}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosThetaSubleading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen cos#theta_{Z2}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosThetaStar": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen cos#theta*",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenCosThetaStarLeading": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": -1,
+            "xmax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "cos#theta*",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GenRapidityDiff": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 20,
+            "xmin": 0,
+            "xmax": 4
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen #Deltay_{ZZ}",
+            "GetYaxis().SetTitle": "Events",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+  "GendPhiOSll": {
+        "Initialize": {
+            "type": "TH1D",
+            "nbins": 16,
+            "xmin": 0,
+            "xmax": 4
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Gen #Delta#phi_{e^{+}#mu^{-}}",
             "GetYaxis().SetTitle": "Events",
             "GetYaxis().SetTitleOffset": 1.2
         }
@@ -2695,6 +2838,86 @@
         "Attributes": {
             "GetXaxis().SetTitle": "Reco Subleading Z p_{T} [GeV]",
             "GetYaxis().SetTitle": "Gen Subleading Z p_{T} [GeV]",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+    "CosThetaLeading_ResponseMatrix": {
+        "Initialize": {
+            "type": "TH2D",
+            "nbinsx": 20,
+            "xmin": -1,
+            "xmax": 1,
+            "nbinsy": 20,
+            "ymin": -1,
+            "ymax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Reco cos#theta_{Z1}",
+            "GetYaxis().SetTitle": "Gen cos#theta_{Z1}",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+    "CosThetaSubleading_ResponseMatrix": {
+        "Initialize": {
+            "type": "TH2D",
+            "nbinsx": 20,
+            "xmin": -1,
+            "xmax": 1,
+            "nbinsy": 20,
+            "ymin": -1,
+            "ymax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Reco cos#theta_{Z2}",
+            "GetYaxis().SetTitle": "Gen cos#theta_{Z2}",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+    "CosThetaStarLeading_ResponseMatrix": {
+        "Initialize": {
+            "type": "TH2D",
+            "nbinsx": 20,
+            "xmin": -1,
+            "xmax": 1,
+            "nbinsy": 20,
+            "ymin": -1,
+            "ymax": 1
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Reco cos#theta*",
+            "GetYaxis().SetTitle": "Gen cos#theta*",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+    "RapidityDiff_ResponseMatrix": {
+        "Initialize": {
+            "type": "TH2D",
+            "nbinsx": 20,
+            "xmin": 0,
+            "xmax": 4,
+            "nbinsy": 20,
+            "ymin": 0,
+            "ymax": 4
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Reco #Deltay_{ZZ}",
+            "GetYaxis().SetTitle": "Gen #Deltay_{ZZ}",
+            "GetYaxis().SetTitleOffset": 1.2
+        }
+    },
+    "dPhiOSll_ResponseMatrix": {
+        "Initialize": {
+            "type": "TH2D",
+            "nbinsx": 16,
+            "xmin": 0,
+            "xmax": 4,
+            "nbinsy": 16,
+            "ymin": 0,
+            "ymax": 4
+        },
+        "Attributes": {
+            "GetXaxis().SetTitle": "Reco #Delta#phi_{e^{+}#mu^{-}}",
+            "GetYaxis().SetTitle": "Gen #Delta#phi_{e^{+}#mu^{-}}",
             "GetYaxis().SetTitleOffset": 1.2
         }
     }
